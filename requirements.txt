@@ -1,0 +1,2 @@
+# ARPGuard runtime dependencies.
+# ARPGuard is intentionally stdlib-only — there are no third-party runtime deps.

@@ -1,0 +1,4 @@
+# Gateway snapshot at time T2 — gateway MAC changed to attacker's de:ad:be:ef:00:01
+gateway (192.168.1.1) at de:ad:be:ef:00:01 on en0 ifscope [ethernet]
+? (192.168.1.10) at 00:1a:2b:3c:4d:5e on en0 ifscope [ethernet]
+laptop (192.168.1.20) at a4:83:e7:aa:bb:cc on en0 ifscope [ethernet]

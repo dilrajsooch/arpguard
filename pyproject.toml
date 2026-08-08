@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arpguard"
+version = "1.0.0"
+description = "Offline ARP spoofing / MITM detector that analyzes ARP-table snapshots."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Dilraj Sooch" }]
+keywords = ["security", "arp", "mitm", "spoofing", "network", "detection"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Topic :: Security",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.scripts]
+arpguard = "arpguard.cli:main"
+
+[tool.setuptools]
+packages = ["arpguard"]

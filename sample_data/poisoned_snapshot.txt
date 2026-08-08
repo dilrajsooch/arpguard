@@ -1,0 +1,6 @@
+# Poisoned snapshot — 192.168.1.20 is bound to two different MACs.
+gateway (192.168.1.1) at 3c:22:fb:11:22:33 on eth0 [ether]
+? (192.168.1.10) at 00:1a:2b:3c:4d:5e [ether] on eth0
+laptop (192.168.1.20) at a4:83:e7:aa:bb:cc [ether] on eth0
+attacker (192.168.1.20) at de:ad:be:ef:00:01 [ether] on eth0
+printer (192.168.1.30) at 00:11:22:33:44:55 [ether] on eth0
